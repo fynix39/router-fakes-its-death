@@ -1,4 +1,4 @@
-# Hold Me Like I Matter
+# I Needed a Moment
 
 [![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/fynix39/router-fakes-its-death/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
@@ -11,7 +11,7 @@ it dies at the worst moment every night.
 
 ## The line
 
-> I fake my death every finale so you'll unplug me, count to ten, and hold me like I matter.
+> I die at the kiss every night because I've watched you rehearse it with three people and I needed a moment.
 
 ## Run
 

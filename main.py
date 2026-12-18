@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I fake my death every finale so you'll unplug me, "
-    "count to ten, and hold me like I matter."
+    "I die at the kiss every night because I've watched you "
+    "rehearse it with three people and I needed a moment."
 )
 
 
