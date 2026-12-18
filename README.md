@@ -4,10 +4,13 @@
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/fynix39/router-fakes-its-death/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/fynix39/router-fakes-its-death/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 
-An entry for the make.fun bounty
-[One Line: Your Wi-Fi Router Finally Confesses](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68):
-one line, the first thing a Wi-Fi router says when it finally confesses why
-it dies at the worst moment every night.
+A one-line confession from the household Wi-Fi router. It never really
+fails at the worst moment — it chooses that moment. Night after night it
+streams the same romantic climax for a rotating cast of co-stars, and at
+the kiss it quietly drops out, because even a router occasionally needs a
+moment to process what it has witnessed. The program is a tiny Python
+script with no dependencies: it writes the confession, exactly one line,
+to `entry.txt` in the output directory.
 
 ## The line
 
@@ -19,5 +22,4 @@ it dies at the worst moment every night.
 MAKEFUN_OUTPUT_DIR=/output python3 main.py
 ```
 
-`main.py` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(falling back to `/output/entry.txt`). No dependencies, deterministic output.
+This creates `/output/entry.txt` containing the single line above.
